@@ -11,4 +11,4 @@ Axon lets you style it fully via Qt's QSS language. To get started, create a **~
 - `QScrollBar` - scrollbar (`QScrollBar`)
 
 ## Applying style
-Its the same as QSS (simmilar to CSS) with the properties, like `background-color` or `border`. Refer to [Qt's QSS guide](ttps://doc.qt.io/qt-6/stylesheet-syntax.html) for more info.
+Its the same as QSS (simmilar to CSS) with the properties, like `background-color` or `border`. Refer to [Qt's QSS guide](https://doc.qt.io/qt-6/stylesheet-syntax.html) for more info.
